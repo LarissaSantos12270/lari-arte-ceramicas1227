@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lari Arte · cerâmica fria personalizada & desenhos digitais</title>
+  <meta name="description" content="Peças personalizadas em cerâmica fria e retratos digitais de pets, feitos à mão pela Lari. Encomendas pelo WhatsApp.">
+  <meta property="og:title" content="Lari Arte">
+  <meta property="og:description" content="Cerâmica fria personalizada & desenhos digitais. Encomendas pelo WhatsApp.">
+  <meta property="og:image" content="/images/produtos/gato-espelho.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#eda64c">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/doto-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Adesivos reutilizáveis (flor, estrela, brilho) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="flor" viewBox="-60 -60 120 120">
+      <g stroke="#7a4a3c" stroke-width="5" fill="#f3b07a">
+        <ellipse rx="17" ry="25" cy="-28"/><ellipse rx="17" ry="25" cy="-28" transform="rotate(72)"/>
+        <ellipse rx="17" ry="25" cy="-28" transform="rotate(144)"/><ellipse rx="17" ry="25" cy="-28" transform="rotate(216)"/>
+        <ellipse rx="17" ry="25" cy="-28" transform="rotate(288)"/>
+      </g>
+      <circle r="13" fill="#d77a5a" stroke="#7a4a3c" stroke-width="5"/>
+    </symbol>
+    <symbol id="estrela" viewBox="0 0 64 64">
+      <path d="M32 4l8 17 19 2-14 13 4 19-17-10-17 10 4-19L5 23l19-2z" fill="#e9b7a8" stroke="#7a4a3c" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M32 16l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="none" stroke="#b9636f" stroke-width="2.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="brilho" viewBox="0 0 20 20">
+      <path d="M10 1v18M1 10h18" stroke="#c9636f" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <div class="aviso" id="aviso" hidden></div>
+
+  <header class="topo">
+    <a class="marca" href="#inicio" id="marca-nome">Lari Arte</a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#como-encomendar">Encomendar</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-colagem" id="hero-colagem" aria-hidden="true"></div>
+      <div class="placa placa-grande">
+        <svg class="adesivo a-flor-1"><use href="#flor"/></svg>
+        <svg class="adesivo a-estrela-1"><use href="#estrela"/></svg>
+        <svg class="adesivo a-brilho-1"><use href="#brilho"/></svg>
+        <svg class="adesivo a-flor-2"><use href="#flor"/></svg>
+        <svg class="adesivo a-estrela-2"><use href="#estrela"/></svg>
+        <h1 class="pontilhado" id="hero-nome">LARI ARTE</h1>
+        <p class="pontilhado claro" id="hero-slogan">cerâmica fria personalizada & desenhos digitais</p>
+      </div>
+      <p class="status" id="status-encomendas">
+        <svg class="adesivo-inline"><use href="#estrela"/></svg>
+        <span class="pontilhado">ENCOMENDAS ABERTAS</span>
+        <svg class="adesivo-inline"><use href="#estrela"/></svg>
+      </p>
+      <a class="botao" href="#catalogo">Ver o catálogo</a>
+    </section>
+
+    <section id="catalogo" class="secao">
+      <h2 class="titulo-secao"><span class="pontilhado">CATÁLOGO</span></h2>
+      <div class="filtros" role="tablist" aria-label="Filtrar por categoria">
+        <button class="filtro ativo" data-filtro="todos" role="tab" aria-selected="true">Tudo</button>
+        <button class="filtro" data-filtro="ceramica" role="tab" aria-selected="false">Cerâmica fria</button>
+        <button class="filtro" data-filtro="desenho" role="tab" aria-selected="false">Desenhos digitais</button>
+      </div>
+      <div class="grade" id="grade">
+        <p class="carregando">Carregando produtos…</p>
+      </div>
+    </section>
+
+    <section id="como-encomendar" class="secao">
+      <h2 class="titulo-secao"><span class="pontilhado">COMO ENCOMENDAR</span></h2>
+      <div class="papel">
+        <ol class="passos" id="passos"></ol>
+        <p class="nota" id="prazo"></p>
+        <a class="botao botao-whats" id="whats-geral" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao duas-colunas">
+      <div class="papel">
+        <h2 class="titulo-papel pontilhado">SOBRE MIM</h2>
+        <p id="sobre-texto"></p>
+      </div>
+      <div class="papel">
+        <h2 class="titulo-papel pontilhado">CUIDADOS</h2>
+        <p class="nota">Como cuidar das peças em cerâmica fria:</p>
+        <ul class="cuidados" id="cuidados"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="pontilhado" id="rodape-nome">LARI ARTE</p>
+    <p class="links-rodape">
+      <a id="rodape-whats" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a id="rodape-insta" href="#" target="_blank" rel="noopener" hidden>Instagram</a>
+    </p>
+    <p class="identificacao" id="identificacao"></p>
+    <p class="pequeno">Peças feitas à mão: cores e detalhes podem variar um pouquinho em relação às fotos.</p>
+  </footer>
+
+  <a class="whats-flutuante" id="whats-flutuante" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg>
+  </a>
+
+  <dialog class="detalhe" id="detalhe">
+    <button class="fechar" id="fechar" aria-label="Fechar">×</button>
+    <div class="detalhe-conteudo">
+      <div class="detalhe-fotos">
+        <div class="moldura-wrap"><div class="moldura"><img id="detalhe-foto" alt=""></div></div>
+        <div class="miniaturas" id="miniaturas"></div>
+      </div>
+      <div class="detalhe-info">
+        <p class="selo" id="detalhe-selo"></p>
+        <h3 id="detalhe-nome"></h3>
+        <p class="preco pontilhado" id="detalhe-preco"></p>
+        <p id="detalhe-descricao"></p>
+        <a class="botao botao-whats" id="detalhe-whats" href="#" target="_blank" rel="noopener">Quero esse!</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "produtos": [
+    {
+      "nome": "Retrato digital do seu pet",
+      "categoria": "desenho",
+      "preco": 25,
+      "preco_prefixo": "",
+      "descricao": "Um desenho digital feito à mão do seu bichinho, a partir de uma foto que você me envia. Cada retrato ganha um fundo pensado para combinar com a personalidade dele. Você recebe o arquivo em alta qualidade, pronto para imprimir ou usar como lembrança.",
+      "disponibilidade": "encomenda",
+      "fotos": [
+        "/images/produtos/gato-espelho.jpg",
+        "/images/produtos/cachorro-branco.jpg",
+        "/images/produtos/gato-roxo.jpg",
+        "/images/produtos/gato-cama.jpg",
+        "/images/produtos/cachorro-preto.jpg"
+      ],
+      "visivel": true
+    },
+    {
+      "nome": "Peça personalizada em cerâmica fria",
+      "categoria": "ceramica",
+      "preco": 55,
+      "preco_prefixo": "",
+      "descricao": "Uma pequena escultura modelada e pintada à mão em cerâmica fria, criada a partir da sua ideia: seu pet, um personagem seu, um objeto especial. Me conta o que você imagina e a gente cria junto.",
+      "disponibilidade": "encomenda",
+      "fotos": [
+        "/images/produtos/foto-em-breve.svg"
+      ],
+      "visivel": true
+    }
+  ]
+}

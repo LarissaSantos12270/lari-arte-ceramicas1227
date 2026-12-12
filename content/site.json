@@ -1,0 +1,23 @@
+{
+  "nome": "Lari Arte",
+  "slogan": "cerâmica fria personalizada & desenhos digitais",
+  "whatsapp": "(35) 98809-1384",
+  "instagram": "",
+  "encomendas_abertas": true,
+  "aviso": "",
+  "sobre": "Oi! Eu sou a Lari. Faço pequenas peças em cerâmica fria, modeladas e pintadas à mão, e desenhos digitais de bichinhos e cenas do dia a dia. Cada encomenda é feita uma de cada vez, com calma e carinho, então nenhuma peça sai igual à outra.",
+  "como_encomendar": [
+    "Escolha um produto e toque em \"Quero esse!\". O WhatsApp abre com a mensagem pronta.",
+    "Me conte sua ideia e mande fotos de referência (do seu pet, do personagem, do que você imaginar).",
+    "Combinamos os detalhes, o valor final e o prazo. O pagamento é combinado direto comigo.",
+    "Eu produzo sua peça e te mando fotos antes da entrega."
+  ],
+  "prazo": "O prazo varia de acordo com a fila de encomendas e é combinado no WhatsApp.",
+  "cuidados": [
+    "A cerâmica fria não é à prova d'água: evite molhar a peça.",
+    "Para limpar, use um pincel macio ou um pano seco.",
+    "Mantenha longe do sol direto e de fontes de calor.",
+    "São peças delicadas: manuseie com cuidado e evite quedas."
+  ],
+  "identificacao": ""
+}

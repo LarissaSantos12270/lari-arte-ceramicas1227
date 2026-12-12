@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f7e3b0"/>
+  <g transform="translate(300 250)" stroke="#5b3a3e" stroke-width="5">
+    <g fill="#f0a35a">
+      <ellipse rx="34" ry="52" cy="-58"/>
+      <ellipse rx="34" ry="52" cy="-58" transform="rotate(72)"/>
+      <ellipse rx="34" ry="52" cy="-58" transform="rotate(144)"/>
+      <ellipse rx="34" ry="52" cy="-58" transform="rotate(216)"/>
+      <ellipse rx="34" ry="52" cy="-58" transform="rotate(288)"/>
+    </g>
+    <circle r="28" fill="#c9636f"/>
+  </g>
+  <text x="300" y="440" text-anchor="middle" font-family="monospace" font-size="40" font-weight="bold" fill="#b9636f" letter-spacing="4">FOTO EM BREVE</text>
+</svg>

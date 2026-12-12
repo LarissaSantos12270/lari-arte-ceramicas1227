@@ -1,0 +1,111 @@
+# Configuração do painel Pages CMS (https://app.pagescms.org)
+# Define o que a Lari consegue editar pelo painel, sem mexer em código.
+
+media:
+  input: images/produtos
+  output: /images/produtos
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: produtos
+    label: Produtos
+    type: file
+    path: content/produtos.json
+    fields:
+      - name: produtos
+        label: Produtos
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{nome}'
+        fields:
+          - name: nome
+            label: Nome do produto
+            type: string
+            required: true
+          - name: categoria
+            label: Categoria
+            type: select
+            required: true
+            options:
+              values:
+                - { value: ceramica, label: Cerâmica fria }
+                - { value: desenho, label: Desenho digital }
+          - name: preco
+            label: Preço (R$)
+            type: number
+            description: 'Só o número. Ex.: 55 ou 39.90'
+            options:
+              min: 0
+          - name: preco_prefixo
+            label: Texto antes do preço (opcional)
+            type: string
+            description: 'Ex.: "a partir de". Deixe vazio para mostrar só o preço.'
+          - name: descricao
+            label: Descrição
+            type: text
+          - name: disponibilidade
+            label: Disponibilidade
+            type: select
+            options:
+              values:
+                - { value: encomenda, label: Sob encomenda }
+                - { value: pronta, label: Pronta entrega }
+                - { value: esgotado, label: Esgotado }
+          - name: fotos
+            label: Fotos
+            type: image
+            description: A primeira foto é a capa do produto. Prefira fotos quadradas.
+            options:
+              multiple: { max: 8 }
+              unique: true
+          - name: visivel
+            label: Mostrar no site
+            type: boolean
+            description: Desmarque para esconder o produto sem apagar.
+
+  - name: site
+    label: Informações do site
+    type: file
+    path: content/site.json
+    fields:
+      - name: nome
+        label: Nome da loja
+        type: string
+      - name: slogan
+        label: Frase abaixo do nome
+        type: string
+      - name: whatsapp
+        label: WhatsApp para pedidos
+        type: string
+        description: 'Com DDD. Ex.: (35) 98809-1384'
+      - name: instagram
+        label: Instagram (sem @)
+        type: string
+      - name: encomendas_abertas
+        label: Encomendas abertas
+        type: boolean
+        description: Desmarque quando a agenda estiver cheia. O site mostra "encomendas fechadas".
+      - name: aviso
+        label: Aviso no topo (opcional)
+        type: string
+        description: 'Ex.: "Pedidos de Natal até 15/12". Deixe vazio para não mostrar.'
+      - name: sobre
+        label: Texto "Sobre mim"
+        type: text
+      - name: como_encomendar
+        label: Passos de "Como encomendar"
+        type: string
+        list: true
+      - name: prazo
+        label: Texto sobre prazo
+        type: string
+      - name: cuidados
+        label: Cuidados com as peças
+        type: string
+        list: true
+      - name: identificacao
+        label: Identificação no rodapé
+        type: string
+        description: 'Nome, CPF ou CNPJ e cidade de quem vende. Ex.: "Larissa X · CPF 000.000.000-00 · Itajubá/MG"'
